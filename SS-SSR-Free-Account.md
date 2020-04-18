@@ -2,7 +2,7 @@ Welcome to the FreeSSR wiki!
 
 @免费翻墙方法
 
-## 翻墙后推荐网站
+### 翻墙后推荐网站
  
 www.google.com(谷歌；搜索类） 
 www.youtube.com(油管；视频类） 
