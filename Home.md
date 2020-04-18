@@ -17,10 +17,15 @@ www.google.com(谷歌；搜索类） www.youtube.com(油管；视频类）
 
 ---------------------
 **账号：**104.156.250.47
+
 **端口：**1124
+
 **密码：**stdnet.com
+
 **加密方式：**aes-256-cfb
+
 **协议：**origin
+
 **混淆：**plain
 
 ![示意图](/image/sample.JPG)
