@@ -28,7 +28,7 @@ www.youtube.com(油管；视频类）
 
 **混淆：**plain
 
-![示意图](/images/sample.JPG)
+![示意图](images/sample.JPG)
 
 ---------------------
 ### SSR客户端下载：
